@@ -1,4 +1,4 @@
-# FunBox
+# [FunBox](https://github.com/boostcampwm2023/and05-funbox/wiki)
 ## [Team RPG](https://github.com/boostcampwm2023/and05-funbox/wiki#team-rpg-rythm-power-gypjoongryuk)
 ## 기록
 ### 스프린트 계획 회의록
