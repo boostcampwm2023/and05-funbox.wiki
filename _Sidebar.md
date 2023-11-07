@@ -1,6 +1,6 @@
-# [FunBox](https://github.com/boostcampwm2023/and05-funbox/wiki)
+# FunBox
 
-## [Team RPG](https://github.com/boostcampwm2023/and05-funbox/wiki#team-rpg-rythm-power-gypjoongryuk)
+## Team RPG
 
 ### 그라운드 룰
 
