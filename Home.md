@@ -2,15 +2,9 @@
 
 ## 팀 구성
 
-- 김선범 J020 : https://github.com/k33ps/
-- 김승찬 J023 : https://github.com/sschan99
-- 김시환 K008 : https://github.com/van1164
-- 김신영 K009 : https://github.com/tlsdud135
-- 정지원 K037 : https://github.com/littlesam95
-
 |J020 김선범|J023 김승찬|K008 김시환|K009 김신영|K037 정지원|
 |:--:|:--:|:--:|:--:|:--:|
-|ㅇ|ㅇ|ㅇ|ㅇ|<a href="https://github.com/littlesam95"> <img src="https://avatars.githubusercontent.com/u/55424662?v=4" width="100px" height="100px"> </a>|
+|<a href="https://github.com/k33ps/"> <img src="https://avatars.githubusercontent.com/u/11827454?v=4" width="100px" height="100px"> </a>|<a href="https://github.com/sschan99"> <img src="https://avatars.githubusercontent.com/u/42964952?v=4" width="100px" height="100px"> </a>|<a href="https://github.com/van1164"> <img src="https://avatars.githubusercontent.com/u/52437971?v=4" width="100px" height="100px"> </a>|<a href="https://github.com/tlsdud135"> <img src="https://avatars.githubusercontent.com/u/62438036?v=4" width="100px" height="100px"> </a>|<a href="https://github.com/littlesam95"> <img src="https://avatars.githubusercontent.com/u/55424662?v=4" width="100px" height="100px"> </a>|
 
 ## **6주간의 방향성**
 
