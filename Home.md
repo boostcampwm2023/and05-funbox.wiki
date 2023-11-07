@@ -8,7 +8,7 @@
 - 김신영 K009 : https://github.com/tlsdud135
 - 정지원 K037 : https://github.com/littlesam95
 
-## **6주간의 방향성 ← 중요!**
+## **6주간의 방향성**
 
 ### 성장 목표 (우리에게 이 프로젝트는 무엇인가?)
 
