@@ -1,5 +1,5 @@
 # FunBox
-## Team RPG
+## [Team RPG](https://github.com/boostcampwm2023/and05-funbox/wiki#%ED%8C%80-%EA%B5%AC%EC%84%B1)
 ## 기록
 ### 스프린트 계획 회의록
 - [1주차](https://github.com/boostcampwm2023/and05-funbox/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
