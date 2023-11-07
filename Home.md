@@ -8,6 +8,10 @@
 - 김신영 K009 : https://github.com/tlsdud135
 - 정지원 K037 : https://github.com/littlesam95
 
+|J020 김선범|J023 김승찬|K008 김시환|K009 김신영|K037 정지원|
+|:--:|:--:|:--:|:--:|:--:|
+|ㅇ|ㅇ|ㅇ|ㅇ|<a href="https://github.com/littlesam95"> <img src="https://avatars.githubusercontent.com/u/55424662?v=4" width="100px" height="100px"> </a>|
+
 ## **6주간의 방향성**
 
 ### 성장 목표 (우리에게 이 프로젝트는 무엇인가?)
