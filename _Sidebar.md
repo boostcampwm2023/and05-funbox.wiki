@@ -8,7 +8,7 @@
 
 
 ### 기획 회의록
-  - [2023-11-06](https://github.com/boostcampwm2023/and05-funbox/wiki/231105-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+  - [2023-11-06](https://github.com/boostcampwm2023/and05-funbox/wiki/231106-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [2023-11-07](https://github.com/boostcampwm2023/and05-funbox/wiki/231107-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [2023-11-08](https://github.com/boostcampwm2023/and05-funbox/wiki/231108-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [2023-11-09](https://github.com/boostcampwm2023/and05-funbox/wiki/231109-%ED%9A%8C%EC%9D%98%EB%A1%9D)
