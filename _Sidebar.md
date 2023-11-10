@@ -17,6 +17,7 @@
 ### 데일리 스크럼 기록
 
 ### 팀 회고
+  - [2023-11-10](https://github.com/boostcampwm2023/and05-funbox/wiki/231110-%ED%8C%80%ED%9A%8C%EA%B3%A0)
 
 ### 개인 회고
 
