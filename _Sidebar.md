@@ -8,13 +8,14 @@
 
 
 ### 기획 회의록
-  - [2023-11-06](https://github.com/boostcampwm2023/and05-funbox/wiki/231106-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [2023-11-07](https://github.com/boostcampwm2023/and05-funbox/wiki/231107-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [2023-11-08](https://github.com/boostcampwm2023/and05-funbox/wiki/231108-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [2023-11-09](https://github.com/boostcampwm2023/and05-funbox/wiki/231109-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
-
 ### 스프린트 계획 회의록
+  - [1주차](https://github.com/boostcampwm2023/and05-funbox/wiki/231106-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+  - [2주차](https://github.com/boostcampwm2023/and05-funbox/wiki/231113-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+
 ### 데일리 스크럼 기록
 
 ### 팀 회고
