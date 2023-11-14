@@ -17,11 +17,12 @@
   - [2주차](https://github.com/boostcampwm2023/and05-funbox/wiki/231113-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ### 데일리 스크럼 기록
+  - [2주차 화요일](https://github.com/boostcampwm2023/and05-funbox/wiki/231114-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ### 팀 회고
-  - [2023-11-10](https://github.com/boostcampwm2023/and05-funbox/wiki/231110-%ED%8C%80%ED%9A%8C%EA%B3%A0)
+  - [1주차](https://github.com/boostcampwm2023/and05-funbox/wiki/231110-%ED%8C%80%ED%9A%8C%EA%B3%A0)
 
 ### 개인 회고
-  - [2023-11-10](https://github.com/boostcampwm2023/and05-funbox/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0)
+  - [1주차](https://github.com/boostcampwm2023/and05-funbox/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0)
 
 ### 멘토링 기록
