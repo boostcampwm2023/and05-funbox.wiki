@@ -21,6 +21,7 @@
 
 ### 데일리 스크럼 기록
   - [2주차 화요일](https://github.com/boostcampwm2023/and05-funbox/wiki/231114-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+  - [2주차 수요일](https://github.com/boostcampwm2023/and05-funbox/wiki/231115-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ### 팀 회고
   - [1주차](https://github.com/boostcampwm2023/and05-funbox/wiki/231110-%ED%8C%80%ED%9A%8C%EA%B3%A0)
