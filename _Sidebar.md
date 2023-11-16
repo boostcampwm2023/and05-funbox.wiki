@@ -2,7 +2,7 @@
 
 ## Team RPG
 
-### 그라운드 룰
+### 협업 전략
   - [Commit 컨벤션](https://github.com/boostcampwm2023/and05-funbox/wiki/Commit-%EC%BB%A8%EB%B2%A4%EC%85%98)
   - [PR 컨벤션](https://github.com/boostcampwm2023/and05-funbox/wiki/PR-%EC%BB%A8%EB%B2%A4%EC%85%98)
   - [Issue 컨벤션](https://github.com/boostcampwm2023/and05-funbox/wiki/Issue-%EC%BB%A8%EB%B2%A4%EC%85%98)
