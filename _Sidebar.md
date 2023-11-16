@@ -2,18 +2,16 @@
 
 ## Team RPG
 
-### 협업 전략
+### 팀 프로젝트 전략
   - [Branch 전략](https://github.com/boostcampwm2023/and05-funbox/wiki/Branch-%EC%A0%84%EB%9E%B5)
   - [Commit 컨벤션](https://github.com/boostcampwm2023/and05-funbox/wiki/Commit-%EC%BB%A8%EB%B2%A4%EC%85%98)
   - [PR 컨벤션](https://github.com/boostcampwm2023/and05-funbox/wiki/PR-%EC%BB%A8%EB%B2%A4%EC%85%98)
   - [Issue 컨벤션](https://github.com/boostcampwm2023/and05-funbox/wiki/Issue-%EC%BB%A8%EB%B2%A4%EC%85%98)
   - [Ground Rule](https://github.com/boostcampwm2023/and05-funbox/wiki/Ground-Rule)
 
-### Notion
-  - [링크](https://www.notion.so/standingtiger/FunBox-17ef334b88974d09b356c4833cc37806)
-
-### Figma
-  - [링크](https://www.figma.com/file/c9IdPAAQe3zi9k6JwaSzGj/FunBox?type=design&node-id=2-2525&mode=design&t=1A9aJefNczPe5I08-0)
+### 협업 툴
+  - [Notion](https://www.notion.so/standingtiger/FunBox-17ef334b88974d09b356c4833cc37806)
+  - [Figma](https://www.figma.com/file/c9IdPAAQe3zi9k6JwaSzGj/FunBox?type=design&node-id=2-2525&mode=design&t=1A9aJefNczPe5I08-0)
 
 ## 기록
 
