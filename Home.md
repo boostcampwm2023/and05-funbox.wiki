@@ -6,7 +6,6 @@
 |J020 김선범|J023 김승찬|K008 김시환|K009 김신영|K037 정지원|
 |:--:|:--:|:--:|:--:|:--:|
 |<a href="https://github.com/k33ps/"> <img src="https://avatars.githubusercontent.com/u/11827454?v=4" width="100px" height="100px"> </a>|<a href="https://github.com/sschan99"> <img src="https://avatars.githubusercontent.com/u/42964952?v=4" width="100px" height="100px"> </a>|<a href="https://github.com/van1164"> <img src="https://avatars.githubusercontent.com/u/52437971?v=4" width="100px" height="100px"> </a>|<a href="https://github.com/tlsdud135"> <img src="https://avatars.githubusercontent.com/u/62438036?v=4" width="100px" height="100px"> </a>|<a href="https://github.com/littlesam95"> <img src="https://avatars.githubusercontent.com/u/55424662?v=4" width="100px" height="100px"> </a>|
-|한 마디|한 마디|한 마디|한 마디|<center>열심히 하겠습니다.</center>|
 
 </div>
 
