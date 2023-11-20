@@ -24,6 +24,7 @@
 ### 스프린트 계획 회의록
   - [1주차](https://github.com/boostcampwm2023/and05-funbox/wiki/231106-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [2주차](https://github.com/boostcampwm2023/and05-funbox/wiki/231113-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+  - [3주차](https://github.com/boostcampwm2023/and05-funbox/wiki/231120-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ### 데일리 스크럼 기록
 
