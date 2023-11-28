@@ -39,6 +39,9 @@
   - [3주차 수요일](https://github.com/boostcampwm2023/and05-funbox/wiki/231122-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [3주차 목요일](https://github.com/boostcampwm2023/and05-funbox/wiki/231123-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
+#### 4주차
+  - [4주차 화요일](https://github.com/boostcampwm2023/and05-funbox/wiki/231128-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+
 ### 팀 회고
   - [1주차](https://github.com/boostcampwm2023/and05-funbox/wiki/231110-%ED%8C%80%ED%9A%8C%EA%B3%A0)
   - [2주차](https://github.com/boostcampwm2023/and05-funbox/wiki/20231117-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
