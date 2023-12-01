@@ -12,6 +12,7 @@
 ### 협업 툴
   - [Notion](https://www.notion.so/standingtiger/FunBox-17ef334b88974d09b356c4833cc37806)
   - [Figma](https://www.figma.com/file/c9IdPAAQe3zi9k6JwaSzGj/FunBox?type=design&node-id=2-2525&mode=design&t=1A9aJefNczPe5I08-0)
+  - [Canva]()
 
 ## 기록
 
@@ -43,6 +44,10 @@
   - [4주차 화요일](https://github.com/boostcampwm2023/and05-funbox/wiki/231128-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [4주차 수요일](https://github.com/boostcampwm2023/and05-funbox/wiki/231129-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [4주차 목요일](https://github.com/boostcampwm2023/and05-funbox/wiki/231130-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+
+#### 5주차
+
+#### 6주차
 
 ### 팀 회고
   - [1주차](https://github.com/boostcampwm2023/and05-funbox/wiki/231110-%ED%8C%80%ED%9A%8C%EA%B3%A0)
