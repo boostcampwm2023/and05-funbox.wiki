@@ -61,7 +61,7 @@
   - [2주차](https://github.com/boostcampwm2023/and05-funbox/wiki/20231117-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
   - [3주차](https://github.com/boostcampwm2023/and05-funbox/wiki/20231124-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
   - [4주차](https://github.com/boostcampwm2023/and05-funbox/wiki/20231201-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
-  - [5주차]()
+  - [5주차](https://github.com/boostcampwm2023/and05-funbox/wiki/20231208-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
   - [6주차]()
 
 ### 개인 회고
