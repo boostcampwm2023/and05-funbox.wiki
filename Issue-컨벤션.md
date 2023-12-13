@@ -1,4 +1,4 @@
-### GitHub Issue 컨벤션
+## 📃 GitHub Issue 컨벤션
  - Backlog를 Repository의 Projects에 작성
  - type과 역할(Android/Backend)를 labels로 구분
  - title, assignees, status, milestone, iteration, estimate, priority 추가
