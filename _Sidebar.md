@@ -46,7 +46,7 @@
 
 #### 5주차
   - [5주차 화요일](https://github.com/boostcampwm2023/and05-funbox/wiki/231205-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-  - [5주차 수요일]()
+  - [5주차 수요일](https://github.com/boostcampwm2023/and05-funbox/wiki/231206-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [5주차 목요일]()
 
 #### 6주차
