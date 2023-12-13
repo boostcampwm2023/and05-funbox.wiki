@@ -1,4 +1,4 @@
-### 브랜치 전략
+## 🔧 브랜치 전략
 
 - gitflow와 github-flow 사이에서 고민
     - github-flow : 작은 규모의 개발팀이 민첩하게 사용하기 좋음
