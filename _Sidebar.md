@@ -12,7 +12,7 @@
 ### 협업 툴
   - [Notion](https://www.notion.so/standingtiger/FunBox-17ef334b88974d09b356c4833cc37806)
   - [Figma](https://www.figma.com/file/c9IdPAAQe3zi9k6JwaSzGj/FunBox?type=design&node-id=2-2525&mode=design&t=1A9aJefNczPe5I08-0)
-  - [Canva]()
+  - [Canva](https://www.canva.com/design/DAF0AW5ZabE/UonENv1BY5rDBRAFByuVzg/edit?utm_content=DAF0AW5ZabE&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 ## 기록
 
