@@ -70,7 +70,7 @@
   - [3주차](https://github.com/boostcampwm2023/and05-funbox/wiki/3%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0)
   - [4주차](https://github.com/boostcampwm2023/and05-funbox/wiki/4%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0)
   - [5주차](https://github.com/boostcampwm2023/and05-funbox/wiki/5%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0)
-  - [6주차]()
+  - [6주차](https://github.com/boostcampwm2023/and05-funbox/wiki/6%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0)
 
 ### 멘토링 기록
 
