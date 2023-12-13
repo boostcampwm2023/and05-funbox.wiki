@@ -53,7 +53,7 @@
 
 #### 6주차
   - [6주차 화요일](https://github.com/boostcampwm2023/and05-funbox/wiki/231212-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-  - [6주차 수요일]()
+  - [6주차 수요일](https://github.com/boostcampwm2023/and05-funbox/wiki/231213-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [6주차 목요일]()
 
 ### 팀 회고
