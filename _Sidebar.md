@@ -16,7 +16,6 @@
 
 ## 기록
 
-
 ### 기획 회의록
   - [1주차 화요일](https://github.com/boostcampwm2023/and05-funbox/wiki/231107-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [1주차 수요일](https://github.com/boostcampwm2023/and05-funbox/wiki/231108-%ED%9A%8C%EC%9D%98%EB%A1%9D)
@@ -46,20 +45,30 @@
   - [4주차 목요일](https://github.com/boostcampwm2023/and05-funbox/wiki/231130-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 #### 5주차
+  - [5주차 화요일](https://github.com/boostcampwm2023/and05-funbox/wiki/231205-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+  - [5주차 수요일]()
+  - [5주차 목요일]()
 
 #### 6주차
+  - [6주차 화요일]()
+  - [6주차 수요일]()
+  - [6주차 목요일]()
 
 ### 팀 회고
   - [1주차](https://github.com/boostcampwm2023/and05-funbox/wiki/231110-%ED%8C%80%ED%9A%8C%EA%B3%A0)
   - [2주차](https://github.com/boostcampwm2023/and05-funbox/wiki/20231117-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
   - [3주차](https://github.com/boostcampwm2023/and05-funbox/wiki/20231124-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
   - [4주차](https://github.com/boostcampwm2023/and05-funbox/wiki/20231201-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
+  - [5주차]()
+  - [6주차]()
 
 ### 개인 회고
   - [1주차](https://github.com/boostcampwm2023/and05-funbox/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0)
   - [2주차](https://github.com/boostcampwm2023/and05-funbox/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0)
   - [3주차](https://github.com/boostcampwm2023/and05-funbox/wiki/3%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0)
   - [4주차](https://github.com/boostcampwm2023/and05-funbox/wiki/4%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0)
+  - [5주차]()
+  - [6주차]()
 
 ### 멘토링 기록
 
