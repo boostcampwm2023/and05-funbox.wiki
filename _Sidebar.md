@@ -26,7 +26,7 @@
   - [2주차](https://github.com/boostcampwm2023/and05-funbox/wiki/231113-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [3주차](https://github.com/boostcampwm2023/and05-funbox/wiki/231120-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [4주차](https://github.com/boostcampwm2023/and05-funbox/wiki/231127-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-  - [5주차]()
+  - [5주차](https://github.com/boostcampwm2023/and05-funbox/wiki/231204-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [6주차]()
 
 ### 데일리 스크럼 기록
